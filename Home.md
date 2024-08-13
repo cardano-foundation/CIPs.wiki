@@ -14,7 +14,8 @@ This should always be considered a living document: if readers of any category b
 
 Readers are encouraged to read all material up through the level of your involvement: skipping any subtopics that might not be relevant to you.  More detailed topics will be given longer index numbers in the title, visible under the **▶ Pages** heading in the sidebar, branching from these major headings:
 
-> ℹ️ Expanding any article in the sidebar (clicking ▶ symbol) will show links to all of its own headings (under ▼ symbol)
+> [!NOTE]
+> Expanding any article in the sidebar (clicking ▶ symbol) will show links to all of its own headings (under ▼ symbol)
 
 ### [[1. CIPs for the Community]]
 
