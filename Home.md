@@ -35,4 +35,6 @@ This is a checklist of CIP editor responsibilities and goals: for editors themse
 - Channel for **biweekly CIP Meetings** (video & screen sharing supported, but mainly voice is used)
 - Discussions & announcements of working groups (wallets, metadata, query, other data structures & tooling)
 
+**Subscribe for invitations to CIP meetings**: https://lu.ma/cardano-cip
+
 Cardano Forum: [CIP Category](https://forum.cardano.org/c/developers/cips/122)
