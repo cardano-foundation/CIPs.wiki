@@ -8,7 +8,7 @@ CIP-0001 was long considered the only necessary document to describe Cardano's s
 
 Three years from that beginning, the level of community interaction resulting from the CIP process has become more complex and widespread, so the current editors believe the quality of Cardano's standards process will benefit from a higher level description of the process beyond the bare technical requirements outlined in CIP-0001.
 
-This should always be considered a living document: if readers of any category believe the material needs to be corrected or extended, please file a [GitHub Issue](https://github.com/cardano-foundation/CIPs/issues) so editors can respond to your suggestion.  Editors will also ensure proactively that this material remains up to date.
+These pages should always be considered living documents: if readers of any category believe the material needs to be corrected or extended, please file a [GitHub Issue](https://github.com/cardano-foundation/CIPs/issues) so editors can respond to your suggestion.  Editors will also ensure proactively that this material remains up to date.
 
 ## Major sections
 
