@@ -31,7 +31,7 @@ This is a checklist of CIP editor responsibilities and goals: for editors themse
 
 ## Key links & resources
 
-**[Discord: Cardano Improvement Proposals](https://discord.com/channels/971785110770831360/992011119872970762)** (use [invitation link](https://discord.gg/J8sGdCuKhs) if not already a member), containing:
+**[Discord: Cardano Improvement Proposals](https://discord.com/channels/971785110770831360/992011119872970762)** (use **[invitation link](https://discord.gg/J8sGdCuKhs)** if not already a member), containing:
 - Channel for **biweekly CIP Meetings** (video & screen sharing supported, but mainly voice is used)
 - Discussions & announcements of working groups (wallets, metadata, query, other data structures & tooling)
 - **Subscribe for invitations to CIP meetings**: https://lu.ma/cardano-cip
