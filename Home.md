@@ -6,7 +6,7 @@
 
 CIP-0001 was long considered the only necessary document to describe Cardano's standards process, and the history of the material in the [`cardano-foundation/CIPs`](https://github.com/cardano-foundation/CIPs) GitHub repository ([PRs](https://github.com/cardano-foundation/CIPs/pulls) and [Issues](https://github.com/cardano-foundation/CIPs/issues)) was deemed to contain all the knowledge CIP editors and community members would need to understand the CIP process, and by example to write and evaluate new CIPs.
 
-Three years from that beginning, the level of community interaction resulting from the CIP process had become more complex and widespread, so the editors at the time believed the quality of Cardano's standards process wwould benefit from a higher level description of the process beyond the bare technical requirements outlined in CIP-0001.
+Three years from that beginning, the level of community interaction resulting from the CIP process had become more complex and widespread, so the editors at the time believed the quality of Cardano's standards process would benefit from a higher level description of the process beyond the bare technical requirements outlined in CIP-0001.
 
 These pages should always be considered living documents: if readers of any category believe the material needs to be corrected or extended, please file a [GitHub Issue](https://github.com/cardano-foundation/CIPs/issues) so editors can respond to your suggestion.  Editors will also ensure proactively that this material remains up to date.
 
@@ -37,8 +37,6 @@ This is a checklist of CIP editor responsibilities and goals: for editors themse
 - **Subscribe for invitations to CIP meetings**: https://lu.ma/cardano-cip
 - see **CIP meeting agendas** as they are populated: https://hackmd.io/@cip-editors
 
-Web sites where CIPs are also listed:
-- **[cips.cardano.org](https://cips.cardano.org)** = CIP archive statistics & formatted display
-- Cardano Developer Portal > Governance > [Cardano Improvement Proposals (CIPs)](https://developers.cardano.org/docs/governance/cardano-improvement-proposals/CIP-0001)
-
-Cardano Forum: **[CIP Category](https://forum.cardano.org/c/developers/cips/122)**
+Other web sites for CIPs:
+- **[cips.cardano.org](https://cips.cardano.org)** = Formatted display of CIPs and archive statistics
+- Cardano Forum > **[CIP Category](https://forum.cardano.org/c/developers/cips/122)**
